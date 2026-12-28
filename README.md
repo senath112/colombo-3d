@@ -1,6 +1,6 @@
 # Colombo in 3D
 
-[Explore Colombo](https://senath112.github.io/colombo-3d/) or open index.html offline in a WebGL browser.
+[Download index.html](https://github.com/senath112/colombo-3d/releases/latest/download/index.html) and open it in a WebGL browser. The interactive scene works offline.
 
 This stylized model opens at Cinnamon Life Hotel. Use the viewpoint menu to visit Galle Face Green, the promenade, Lotus Tower and other landmarks.
 
